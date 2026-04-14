@@ -1,0 +1,44 @@
+Instructions 
+1. Ideally, select a field of inquiry and a research question that describes a use case that 
+interests you so you can continue to work on it in the future assignment(s)/presentation(s). 
+2. Find a data source on the Internet and download at least one data file (CSV, XLSX, TXT). 
+3. Complete the following tasks/questions in a Jupyter Notebook:  
+Question 1 [2-marks]: Develop a simple linear regression model using one independent 
+variable and one dependent variable of your choice. Interpret the output/result. 
+Question 2 [1-marks]: Model Evaluation: Assumption Verification 
+For the model in Question 1, plot four key diagnostic plots to evaluate regression 
+assumptions including linearity, normality, homoscedasticity, and influence of 
+observations. 
+i. Residuals vs Fitted: Linearity and constant variance 
+ii. Q-Q Plot: Normality 
+iii. Scale-Location: Homoscedasticity 
+iv. Residuals vs Leverage: High leverage and Influential points  
+Summarize the plots. 
+Question 3 [1- mark] Find predicted values and residuals for the simple linear regression 
+model. 
+Question 4 [8-marks]: Develop the Multilinear regression models using: 
+i. Baseline full model  
+ii. Forward feature selection/elimination model 
+iii. Backward feature selection/elimination model 
+For each model, interpret and comment on the following evaluation metrics: 
+i. F-statistic  
+ii. R-squared value  
+iii. Adjusted R-squared value 
+iv. Significant independent variables  
+Summarize the output/result. Find the best model. 
+Question 5 [2-marks]: Model Evaluation: Assumption Verification 
+For all the multilinear regression models developed in Question 4, plot four key diagnostic 
+plots to evaluate regression assumptions including linearity, normality, homoscedasticity, 
+and influence of observations. 
+i. Residuals vs Fitted: Linearity and constant variance 
+ii. Q-Q Plot: Normality 
+iii. Scale-Location: Homoscedasticity 
+iv. Residuals vs Leverage: High leverage and Influential points  
+Summarize the plots. 
+Question 6 [1- mark] Find predicted values and residuals for the Multilinear regression 
+models.
+
+Additional Mandatory Requirement:
+Each Markup cell should have talking points which collectively should cover the notebook as a presentation to the class within 4 minutes.
+First 2 minutes will be spent by myself - Muthu explaining the use case and notebook sections assigned to me, and the second 2 minutes will be spent by Ali - my teammate explaining the remaining sections and summarizing the entire exercise.
+Prefix Talking point with "Muthu's Talking point" and "Ali's Talking point:"
